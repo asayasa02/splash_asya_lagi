@@ -1,0 +1,27 @@
+name: splash_asya_lagi
+description: Aplikasi Biodata Siswa
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.4.0
+  google_fonts: ^6.2.1
+  intl: ^0.20.2
+  smooth_page_indicator: ^1.2.0+3
+  shimmer: ^3.0.0
+  flutter_staggered_animations: ^1.1.1
+  animate_do: ^3.3.4
+  shared_preferences: ^2.5.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
